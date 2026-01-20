@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.16">
+  <POU Name="MAIN" Id="{c46a8d96-6149-4b34-aba5-359c057fd7ac}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	myFloat: REAL;
+	myString: STRING;
+	myInteger: INT;
+	
+	numOfBytesFloat: UDINT;
+	numOfBytesString: UDINT;
+	numOfBytesInteger: UDINT;
+	
+	// Declaration of Array
+	myArray: ARRAY[1..2, 1..3] OF REAL;
+	myArray2: ARRAY[1..2] OF ARRAY[1..3] OF REAL;
+	
+	// Type conversion
+	myUSInt: USINT; //255
+	myUInt: UINT;   //65535
+END_VAR	
+	]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[numOfBytesFloat := SIZEOF(myFloat);
+numOfBytesString := SIZEOF(myString);
+numOfBytesInteger := SIZEOF(myInteger);
+
+// convert the value of the bigger DT to the smaller DT
+myUSInt := UINT_TO_USINT(myUInt) + 5;
+
+]]></ST>
+    </Implementation>
+    <LineIds Name="MAIN">
+      <LineId Id="2" Count="0" />
+      <LineId Id="13" Count="1" />
+      <LineId Id="26" Count="0" />
+      <LineId Id="24" Count="0" />
+      <LineId Id="27" Count="0" />
+      <LineId Id="25" Count="0" />
+      <LineId Id="23" Count="0" />
+    </LineIds>
+  </POU>
+</TcPlcObject>

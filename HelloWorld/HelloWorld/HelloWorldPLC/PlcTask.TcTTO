@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Task Name="PlcTask" Id="{8c9749ad-fc6e-4632-9df3-7917cc583c67}">
+    <!--CycleTime in micro seconds.-->
+    <CycleTime>10000</CycleTime>
+    <Priority>20</Priority>
+    <PouCall>
+      <Name>MAIN</Name>
+    </PouCall>
+    <TaskFBGuid>{70ecdf1a-3973-4915-b726-ad35008d6407}</TaskFBGuid>
+    <Fb_init>{e92b5281-e518-49f8-a2aa-45e4dfe0d15e}</Fb_init>
+    <Fb_exit>{924a95d3-1c23-46ba-abe8-6e0ea09d9bcf}</Fb_exit>
+    <CycleUpdate>{7a97e56c-6120-4aa1-ba58-c83ee4a6585f}</CycleUpdate>
+    <PostCycleUpdate>{a282b4be-c96f-46c0-8da7-1a2e62ae623e}</PostCycleUpdate>
+    <ObjectProperties />
+  </Task>
+</TcPlcObject>
